@@ -32,7 +32,7 @@ number1 = int(input("Enter the first number: "))
 print("The first number is:", number1)  # Output: The first number is: 5 (if user inputs 5)
 
 
-pi= FLOAT(input("Enter the value of pi: "))
+pi= float(input("Enter the value of pi: "))
 print("The value of pi is:", pi)  # Output: The value of pi is: 3.14 (ifuser inputs 3.14)
 
 a =input()
@@ -58,19 +58,3 @@ inp = input("Enter your name and age: ")
 a=10
 b=20
 print(10<20)  # Output: True
-print(10>20)  # Output: False
-
-
-print(10<=20)  # Output: True
-print(10>=20)  # Output: False
- 
-print(10==20)  # Output: False
-print(10!=20)  # Output: True   
-
-print(10<20 and 5>3)  # Output: True
-print(10<20 or 5<3)   # Output: True   
-print(not(10<20))  # Output: False
-print(not(10>20))  # Output: True
-
-
-# Example 11
